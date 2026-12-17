@@ -1671,8 +1671,8 @@ cosmiconfig@^5.0.7:
     parse-json "^4.0.0"
 
 cross-spawn@^6.0.0:
-  version "6.0.6"
-  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-6.0.6.tgz#30d0efa0712ddb7eb5a76e1e8721bffafa6b5d57"
+  version "6.0.10"
+  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-6.0.10.tgz#6e6b54f1a344b0f098b853cd61341266f935b5ec"
   dependencies:
     nice-try "^1.0.4"
     path-key "^2.0.1"
@@ -1681,8 +1681,8 @@ cross-spawn@^6.0.0:
     which "^1.2.9"
 
 cross-spawn@^7.0.2, cross-spawn@^7.0.3:
-  version "7.0.3"
-  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-7.0.3.tgz#f73a85b9d5d41d045551c177e2882d4ac85728a6"
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-7.1.2.tgz#3e2739b30512a074fd9d40681f087ec1dc961f43"
   dependencies:
     path-key "^3.1.0"
     shebang-command "^2.0.0"
